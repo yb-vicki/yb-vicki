@@ -15,7 +15,7 @@ Data cleaning, exploratory analysis, and visualization exercises — the fundame
 ## Where I'm at
 
 - 🎓 BSc Mathematics, University of Nairobi (2025–2029)
-- 📊 Quantitative Research Consultant, WorldQuant BRAIN — Genius Expert level
+- 📊 Quantitative Research Consultant, WorldQuant BRAIN
 - 🐍 Learning: backtesting methodology, applied statistics, systematic strategy design
 
 ## Let's connect
