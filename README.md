@@ -1,6 +1,6 @@
 # Victor Mungai
 
-**B.S. Mathematics, University of Nairobi (2025–2029)** · **Head of Trading, University Quant Club**
+**B.S. Mathematics, University of Nairobi (2025–2029)** · **Co-founder, UoN Quant Club**
 
 I research and test systematic trading strategies, statistical arbitrage, and market risk models in Python—focusing on what holds up out-of-sample after transaction costs, volatility regimes, and real-world execution constraints.
 
