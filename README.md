@@ -1,23 +1,25 @@
-# Hi, I'm Victor 👋
+# Victor Mungai
 
-BSc Mathematics student, currently working as a Research Consultant at WorldQuant BRAIN.
+**B.S. Mathematics, University of Nairobi (2025–2029)** · **Head of Trading, University Quant Club**
 
-My goal is to become a world-class quantitative analyst, contributing to data-driven investment strategies. I'm building toward that by learning in public — testing trading ideas on real market data and figuring out what actually holds up versus what just sounds good on paper.
+I research and test systematic trading strategies, statistical arbitrage, and market risk models in Python—focusing on what holds up out-of-sample after transaction costs, volatility regimes, and real-world execution constraints.
 
-## What I'm working on
+---
 
-**[Python_trading](https://github.com/yb-vicki/Python_trading)**
-Backtesting simple trading strategies — moving averages, RSI, MACD, Bollinger Bands, price action — against a plain buy-and-hold benchmark. Built to learn what actually works, not to assume it.
+### Featured Repositories
 
-**[Data-science-with-Python](https://github.com/yb-vicki/Data-science-with-Python)**
-Data cleaning, exploratory analysis, and visualization exercises — the fundamentals I've been building before applying them to trading data.
+* **[`NSE_ANALYSIS`](https://github.com/yb-vicki/NSE_ANALYSIS)** — Return distribution modeling, fat-tail/normality diagnostics, and rolling volatility regime analysis across Nairobi Securities Exchange (NSE) equities.
+* **[`Python_trading`](https://github.com/yb-vicki/Python_trading)** — Modular Python backtesting framework for evaluating mean-reversion, momentum, and crossover signals against risk-adjusted benchmarks (Sharpe, drawdowns, and cost sensitivity).
 
-## Where I'm at
+---
 
-- 🎓 BSc Mathematics, University of Nairobi (2025–2029)
-- 📊 Quantitative Research Consultant, WorldQuant BRAIN
-- 🐍 Learning: backtesting methodology, applied statistics, systematic strategy design
+### Focus & Stack
 
-## Let's connect
-[LinkedIn](https://www.linkedin.com/in/victor-mungai-0320a5306) 
+* **Quantitative Research:** Cross-sectional factor modeling, time-series momentum, statistical arbitrage, and out-of-sample overfitting audits
+* **Risk & Attribution:** Volatility regime analysis, drawdown decomposition, and long/short P&L attribution
+* **Tools:** `Python` (`NumPy`, `Pandas`, `SciPy`, `Statsmodels`, `Matplotlib`) · `Jupyter` · `Git` · `Linux/Shell`
 
+---
+
+### Connect
+[LinkedIn](https://www.linkedin.com/in/victor-mungai-0320a5306)
