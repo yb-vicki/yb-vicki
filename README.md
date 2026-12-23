@@ -2,7 +2,7 @@
 
 **B.Sc. Mathematics, University of Nairobi** · **WorldQuant BRAIN Research Consultant** · **Co-Founder, UoN Quant Club**
 
-I work on quantitative finance through Python research notebooks, market-data analysis, and small research tools. Private or live research code is omitted for confidentiality and security.
+I work on quantitative finance through Python research notebooks, market-data analysis, and small research tools. 
 
 ## Selected work
 
