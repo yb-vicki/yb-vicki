@@ -1,25 +1,18 @@
 # Victor Mungai
 
-**B.S. Mathematics, University of Nairobi (2025–2029)** · **Co-founder, UoN Quant Club**
+**B.Sc. Mathematics, University of Nairobi** · **WorldQuant BRAIN Research Consultant** · **Co-Founder, UoN Quant Club**
 
-I research and test systematic trading strategies, statistical arbitrage, and market risk models in Python—focusing on what holds up out-of-sample after transaction costs, volatility regimes, and real-world execution constraints.
+I work on quantitative finance through Python research notebooks, market-data analysis, and small research tools. Private or live research code is omitted for confidentiality and security.
 
----
+## Selected work
 
-### Featured Repositories
+- [UoNQuantClub/bootcamp](https://github.com/UoNQuantClub/bootcamp) — six-session quantitative finance bootcamp covering hypothesis testing, backtesting, and overfitting.
+- [UoNQuantClub/weekly-market-call](https://github.com/UoNQuantClub/weekly-market-call) — tested Python tooling for stock-pick rounds and portfolio comparisons.
+- [yb-vicki/NSE_ANALYSIS](https://github.com/yb-vicki/NSE_ANALYSIS) — KPLC/NSE data validation, empirical return and volatility analysis, and a backtesting notebook.
+- [yb-vicki/Python_trading](https://github.com/yb-vicki/Python_trading) — strategy notebooks covering mean reversion, trend following, price action, and regression.
 
-* **[`NSE_ANALYSIS`](https://github.com/yb-vicki/NSE_ANALYSIS)** — Return distribution modeling, fat-tail/normality diagnostics, and rolling volatility regime analysis across Nairobi Securities Exchange (NSE) equities.
-* **[`Python_trading`](https://github.com/yb-vicki/Python_trading)** — Modular Python backtesting framework for evaluating mean-reversion, momentum, and crossover signals against risk-adjusted benchmarks (Sharpe, drawdowns, and cost sensitivity).
+## Tools
 
----
+Python · pandas · NumPy · Jupyter · Git
 
-### Focus & Stack
-
-* **Quantitative Research:** Cross-sectional factor modeling, time-series momentum, statistical arbitrage, and out-of-sample overfitting audits
-* **Risk & Attribution:** Volatility regime analysis, drawdown decomposition, and long/short P&L attribution
-* **Tools:** `Python` (`NumPy`, `Pandas`, `SciPy`, `Statsmodels`, `Matplotlib`) · `Jupyter` · `Git` · `Linux/Shell`
-
----
-
-### Connect
 [LinkedIn](https://www.linkedin.com/in/victor-mungai-0320a5306)
