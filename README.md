@@ -2,14 +2,14 @@
 
 **B.Sc. Mathematics, University of Nairobi** · **WorldQuant BRAIN Research Consultant** · **Co-Founder, UoN Quant Club**
 
-I work on quantitative finance through Python research notebooks, market-data analysis, and small research tools. 
+I focus on empirical quantitative finance: validating market data, testing hypotheses about returns and risk, and evaluating systematic strategies and portfolios. My public work centers on NSE equities and notebook-based analysis.
 
 ## Selected work
 
-- [UoNQuantClub/bootcamp](https://github.com/UoNQuantClub/bootcamp) — six-session quantitative finance bootcamp covering hypothesis testing, backtesting, and overfitting.
-- [yb-vicki/NSE_ANALYSIS](https://github.com/yb-vicki/NSE_ANALYSIS) — KPLC/NSE data validation, empirical return and volatility analysis, and a backtesting notebook.
-- [yb-vicki/Python_trading](https://github.com/yb-vicki/Python_trading) — strategy notebooks covering mean reversion, trend following, price action, and regression.
-- [UoNQuantClub/weekly-market-call](https://github.com/UoNQuantClub/weekly-market-call) — stock-pick rounds and portfolio comparisons.
+- [UoNQuantClub/bootcamp](https://github.com/UoNQuantClub/bootcamp) — four-week, eight-session quantitative finance curriculum, with materials on market data, return statistics, testable hypotheses, backtesting pitfalls, and overfitting.
+- [yb-vicki/NSE_ANALYSIS](https://github.com/yb-vicki/NSE_ANALYSIS) — KPLC/NSE price-data cleaning and validation, return-distribution and volatility analysis, cross-asset correlations, and exploratory signal/backtesting notebooks.
+- [yb-vicki/Python_trading](https://github.com/yb-vicki/Python_trading) — systematic strategy experiments in mean reversion, trend following, price action, and regression, with backtesting and risk/performance measures including Sharpe, Sortino, and drawdown.
+- [UoNQuantClub/weekly-market-call](https://github.com/UoNQuantClub/weekly-market-call) — weekly return-forecast scoring and equal- and factor-weighted virtual portfolios benchmarked against NASI; evaluates net returns and alpha after documented transaction costs.
 
 ## Tools
 
