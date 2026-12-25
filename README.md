@@ -7,9 +7,9 @@ I work on quantitative finance through Python research notebooks, market-data an
 ## Selected work
 
 - [UoNQuantClub/bootcamp](https://github.com/UoNQuantClub/bootcamp) — six-session quantitative finance bootcamp covering hypothesis testing, backtesting, and overfitting.
-- [UoNQuantClub/weekly-market-call](https://github.com/UoNQuantClub/weekly-market-call) — tested Python tooling for stock-pick rounds and portfolio comparisons.
 - [yb-vicki/NSE_ANALYSIS](https://github.com/yb-vicki/NSE_ANALYSIS) — KPLC/NSE data validation, empirical return and volatility analysis, and a backtesting notebook.
 - [yb-vicki/Python_trading](https://github.com/yb-vicki/Python_trading) — strategy notebooks covering mean reversion, trend following, price action, and regression.
+- [UoNQuantClub/weekly-market-call](https://github.com/UoNQuantClub/weekly-market-call) — stock-pick rounds and portfolio comparisons.
 
 ## Tools
 
