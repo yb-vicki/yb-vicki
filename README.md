@@ -2,7 +2,7 @@
 
 **B.Sc. Mathematics, University of Nairobi** · **WorldQuant BRAIN Research Consultant** · **Co-Founder, UoN Quant Club**
 
-I focus on empirical quantitative finance: validating market data, testing hypotheses about returns and risk, and evaluating systematic strategies and portfolios. My public work centers on NSE equities and notebook-based analysis.
+I focus on empirical quantitative finance: validating market data, testing hypotheses about returns and risk, and evaluating systematic strategies and portfolios. My public work centers on NSE and global equities and notebook-based analysis.
 
 ## Selected work
 
