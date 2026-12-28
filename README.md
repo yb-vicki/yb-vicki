@@ -1,12 +1,6 @@
 # Hi, I'm Victor Mungai
 
-I work on quantitative finance through Python research notebooks, market-data analysis, and small research tools.
-
-- B.Sc. Mathematics, University of Nairobi
-- WorldQuant BRAIN Research Consultant
-- Co-Founder, UoN Quant Club
-
-**Ask me about:** empirical quantitative finance, market data, return and risk analysis, and evaluating systematic strategies.
+Mathematics student at the University of Nairobi interested in quantitative research, systematic trading and financial markets.
 
 ## Selected work
 
