@@ -1,8 +1,12 @@
-# Victor Mungai
+# Hi, I'm Victor Mungai
 
-**B.Sc. Mathematics, University of Nairobi** · **WorldQuant BRAIN Research Consultant** · **Co-Founder, UoN Quant Club**
+I work on quantitative finance through Python research notebooks, market-data analysis, and small research tools.
 
-I focus on empirical quantitative finance: validating market data, testing hypotheses about returns and risk, and evaluating systematic strategies and portfolios. My public work centers on NSE and global equities and notebook-based analysis.
+- B.Sc. Mathematics, University of Nairobi
+- WorldQuant BRAIN Research Consultant
+- Co-Founder, UoN Quant Club
+
+**Ask me about:** empirical quantitative finance, market data, return and risk analysis, and evaluating systematic strategies.
 
 ## Selected work
 
@@ -14,5 +18,11 @@ I focus on empirical quantitative finance: validating market data, testing hypot
 ## Tools
 
 Python · pandas · NumPy · Jupyter · Git
+
+## GitHub streak
+
+[![GitHub contribution streak for yb-vicki](https://streak-stats.demolab.com?user=yb-vicki&theme=github-dark-blue)](https://github.com/yb-vicki)
+
+## Contact
 
 [LinkedIn](https://www.linkedin.com/in/victor-mungai-0320a5306)
