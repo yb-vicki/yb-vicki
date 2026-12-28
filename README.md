@@ -9,13 +9,14 @@ Mathematics student at the University of Nairobi interested in quantitative rese
 - [yb-vicki/Python_trading](https://github.com/yb-vicki/Python_trading) — systematic strategy experiments in mean reversion, trend following, price action, and regression, with backtesting and risk/performance measures including Sharpe, Sortino, and drawdown.
 - [UoNQuantClub/weekly-market-call](https://github.com/UoNQuantClub/weekly-market-call) — weekly return-forecast scoring and equal- and factor-weighted virtual portfolios benchmarked against NASI; evaluates net returns and alpha after documented transaction costs.
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=yb-vicki&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" height="165" alt="GitHub stats for yb-vicki" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yb-vicki&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" height="165" alt="Top languages for yb-vicki, compact layout" />
+</p>
+
 ## Tools
 
 Python · pandas · NumPy · Jupyter · Git
-
-## GitHub streak
-
-[![GitHub contribution streak for yb-vicki](https://streak-stats.demolab.com?user=yb-vicki&theme=github-dark-blue)](https://github.com/yb-vicki)
 
 ## Contact
 
