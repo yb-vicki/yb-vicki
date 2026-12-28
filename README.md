@@ -8,7 +8,6 @@ I'm a Mathematics student at the University of Nairobi focused on quantitative r
 
 - Research equity alpha signals using fundamental and market data.
 - Focus on robustness, neutralisation and out-of-sample performance.
-- Expert Consultant; 7th globally in the 2026 Power Pool Alphas Thematic Competition.
 
 **UoN Quantitative Finance Club — Co-founder**
 
@@ -24,7 +23,7 @@ I'm a Mathematics student at the University of Nairobi focused on quantitative r
 
 ## Interests
 
-Quantitative research · Systematic trading · Financial markets · Applied mathematics · Statistical modelling
+Quantitative research · Systematic trading · Financial markets · Applied mathematics · Statistical modelling · Poker · Astronomy
 
 ## Tools
 
